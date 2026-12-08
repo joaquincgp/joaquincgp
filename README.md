@@ -117,20 +117,20 @@ My professional background is in the **banking sector (Banco Pichincha, Ecuador'
 - Remediate **dependency vulnerabilities reported by Snyk (critical to low)** through controlled library upgrades and functional-logic changes, validating builds, regression tests and pipeline health before release.
 - Build monitoring solutions over authentication events, access patterns, device data, geo-referenced activity and system logs to detect **anomalies, fraud indicators and internal/external security threats**.
 
-**Data Engineer ** &nbsp;·&nbsp; *Feb 2026 – Jun 2026*
+**Data Engineer** &nbsp;·&nbsp; *Feb 2026 – Jun 2026*
 - Designed, built and optimized **scalable ETL/ELT pipelines in Python, PySpark, Spark SQL and Airflow**, processing **millions of records** in batch and near real-time flows.
 - Contributed to the design of **scalable data architectures** using the **Medallion pattern** (raw → curated → consumption-ready layers), optimized for performance, maintainability and regulatory traceability.
 - Applied **software-engineering and DataOps practices**: Git versioning, CI/CD, automated data tests, quality gates, monitoring, alerting and controlled deployments across dev, test and production.
 - **Reduced execution time and processing costs** by tuning Spark, PySpark and SQL workloads.
 - Introduced **MCP-based AI tooling** to support code generation, pipeline development, debugging and documentation while keeping review and testing standards.
 
-**Data Analyst ** &nbsp;·&nbsp; *May 2025 – Jan 2026*
+**Data Analyst** &nbsp;·&nbsp; *May 2025 – Jan 2026*
 - Built and productionized end-to-end pipelines on a **data fabric architecture with distributed processing engines**, generating regulatory structures for the **Central Bank of Ecuador (IFTP)**, the **Superintendence of Banks (D01, D06, D08)** and the **Internal Revenue Service (ROTEF)**.
 - Implemented complex business rules through **declarative, parameterized transformations and validations**, guaranteeing consistency, traceability and reproducibility.
 - Developed **reusable validation modules** enforcing referential integrity, completeness, uniqueness and format rules before publication.
 - Automated ingestion and distribution in **CSV, Parquet and JSON** for interoperability with external systems, using **AWS S3, AWS EC2 and Spark**.
 
-**Data Analytics Intern ** &nbsp;·&nbsp; *Oct 2024 – Apr 2025*
+**Data Analytics Intern** &nbsp;·&nbsp; *Oct 2024 – Apr 2025*
 - Managed end-to-end ETL workflows for **high-volume debit and credit card transaction data**, on-premise and in the cloud.
 - Unified heterogeneous data sources into analytical models and **optimized large SQL queries** to remove operational bottlenecks.
 
