@@ -25,19 +25,9 @@ I care about how a system behaves as a whole: how data flows between components,
 
 My professional background is in the **banking sector (Banco Pichincha, Ecuador's largest bank)**, where I've built and maintained production systems that process data covering most of the country's population, in a highly regulated environment where correctness, traceability and reproducibility are non-negotiable.
 
-- ☕ Maintaining and evolving **Java (Gradle) authentication microservices** in production banking systems
-- 🐍 Building **Python backends and data platforms**: FastAPI, PySpark, Airflow and distributed processing at scale
-- 🏛️ Applying **Clean Architecture, SOLID and design patterns** to keep systems testable and easy to evolve
-- 🔐 Working on **security-critical systems**: authentication, access monitoring and fraud/anomaly detection
-- ⚙️ Shipping through **CI/CD pipelines** (Azure DevOps, GitHub Actions) with PR-based workflows, automated tests and controlled deployments
-- 🤖 Strong interest in **AI/ML, LLMs and agentic systems** integrated into backend platforms
-- 🎓 B.S. in Software Engineering 
+- 🎓 B.S. in Software Engineering
 
----
-
-## 🏛 Architecture & Engineering Principles
-
-| Area | What I apply |
+  | Area | What I apply |
 |---|---|
 | **Software Architecture** | Clean Architecture, Layered & Hexagonal (Ports & Adapters) design, separation of concerns, SOLID, GoF design patterns |
 | **Distributed Systems** | Microservices, service decoupling, multi-tenant design, batch & near real-time processing, distributed computing with Spark |
@@ -48,6 +38,9 @@ My professional background is in the **banking sector (Banco Pichincha, Ecuador'
 | **Ways of Working** | Agile / Scrum, technical documentation, close collaboration with QA, DevOps, architecture and governance teams |
 
 ---
+
+---
+
 
 ## 🛠 Tech Stack
 
@@ -120,7 +113,7 @@ My professional background is in the **banking sector (Banco Pichincha, Ecuador'
 
 ### 🏦 Banco Pichincha — Quito, Ecuador
 
-**Senior Data Analyst / Software Developer · Cybersecurity** &nbsp;·&nbsp; *Jun 2026 – Present*
+**Senior Data Analyst / Software Developer · Cybersecurity** &nbsp;·&nbsp; *Jun 2026 – Dec 2026*
 - Maintain and evolve **Java (Gradle) microservices for the authentication (login) component**, working through branch-based workflows, Pull Requests and **Azure DevOps CI/CD pipelines**.
 - Remediate **dependency vulnerabilities reported by Snyk (critical to low)** through controlled library upgrades and functional-logic changes, validating builds, regression tests and pipeline health before release.
 - Build monitoring solutions over authentication events, access patterns, device data, geo-referenced activity and system logs to detect **anomalies, fraud indicators and internal/external security threats**.
