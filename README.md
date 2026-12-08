@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Joaquín Chacón 👋
+# Hi, I'm Joaquín Chacón
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Backend+Software+Engineer;Java+%26+Spring+Boot+%7C+Python+%26+FastAPI;Clean+Architecture+%26+Distributed+Systems;Data-Intensive+Backends+at+Scale" alt="Typing SVG" />
@@ -17,7 +17,7 @@
 
 ---
 
-## 👨‍💻 About Me
+- 🎓 B.S. in Software Engineering
 
 **Backend-focused Software Engineer** based in Quito, Ecuador. My core strength is designing and building **reliable, scalable server-side systems with Java and Python**, with a strong foundation in **software architecture, distributed systems and design patterns**.
 
@@ -25,7 +25,6 @@ I care about how a system behaves as a whole: how data flows between components,
 
 My professional background is in the **banking sector (Banco Pichincha, Ecuador's largest bank)**, where I've built and maintained production systems that process data covering most of the country's population, in a highly regulated environment where correctness, traceability and reproducibility are non-negotiable.
 
-- 🎓 B.S. in Software Engineering
 
   | Area | What I apply |
 |---|---|
@@ -109,9 +108,9 @@ My professional background is in the **banking sector (Banco Pichincha, Ecuador'
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
-### 🏦 Banco Pichincha — Quito, Ecuador
+### Banco Pichincha — Quito, Ecuador
 
 **Senior Data Analyst / Software Developer · Cybersecurity** &nbsp;·&nbsp; *Jun 2026 – Dec 2026*
 - Maintain and evolve **Java (Gradle) microservices for the authentication (login) component**, working through branch-based workflows, Pull Requests and **Azure DevOps CI/CD pipelines**.
@@ -137,7 +136,7 @@ My professional background is in the **banking sector (Banco Pichincha, Ecuador'
 
 ---
 
-## 🚀 Featured Project
+## Featured Projects
 
 ### 🌫️ [ATMOS: Atmospheric Time-series Modeling & Observation System](https://github.com/joaquincgp/ATMOS-Plataforma-Web-de-Analitica-Ambiental)
 *Undergraduate thesis · Environmental analytics platform, designed and validated with researchers*
