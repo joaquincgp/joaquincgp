@@ -31,8 +31,7 @@ My professional background is in the **banking sector (Banco Pichincha, Ecuador'
 - 🔐 Working on **security-critical systems**: authentication, access monitoring and fraud/anomaly detection
 - ⚙️ Shipping through **CI/CD pipelines** (Azure DevOps, GitHub Actions) with PR-based workflows, automated tests and controlled deployments
 - 🤖 Strong interest in **AI/ML, LLMs and agentic systems** integrated into backend platforms
-- 🎓 B.S. in Software Engineering @ Universidad de las Américas (UDLA), **GPA 9.3/10**
-- 🌎 Spanish (native) · English (C2) · French (A2) · Italian (A1)
+- 🎓 B.S. in Software Engineering 
 
 ---
 
